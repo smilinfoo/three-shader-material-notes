@@ -2,20 +2,20 @@
 My notes on Shader Material
 
 # Uniforms #
-mat4 projectionMatrix: 
-mat4 viewMatrix
-mat4 modelMatrix
-mat4 modelViewMatrix
-mat3 normalMatrix
-vec3 cameraPosition
+mat4 projectionMatrix  
+mat4 viewMatrix  
+mat4 modelMatrix  
+mat4 modelViewMatrix  
+mat3 normalMatrix  
+vec3 cameraPosition  
 
 # Optional / Conditional #
 ## Fog ##
 ShaderMaterial ({fog: true})
-  fogColor
-  fogNear
-  fogFar
-  fogDensity
+  fogColor  
+  fogNear  
+  fogFar  
+  fogDensity  
 
 ## lights ##
 ShaderMaterial ({lights: true})
